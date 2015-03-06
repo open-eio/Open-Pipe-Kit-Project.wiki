@@ -24,7 +24,7 @@ You should see
 source: http://weworkweplay.com/play/raspberry-pi-nodejs/
 
 ### Install thingpipe  
-`npm install -g thingpipe` // You may get a bunch of "npm WARN unmet dependency" messages  
+`npm install -g thingpipe` // You may get a bunch of "npm WARN unmet dependency" messages but you can most likely ignore them  
 `pipe --version` // Check that pipe is working
 
 ### How to use the pipe command  
