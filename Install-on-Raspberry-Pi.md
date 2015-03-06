@@ -29,3 +29,5 @@ source: http://weworkweplay.com/play/raspberry-pi-nodejs/
 
 ### How to use the pipe command  
 https://github.com/open-eio/Open-Pipe-Kit/issues/3#issue-53931785
+
+TIP: Use screen to keep pipe watch running without having to keep the terminal open http://aperiodic.net/screen/quick_reference
