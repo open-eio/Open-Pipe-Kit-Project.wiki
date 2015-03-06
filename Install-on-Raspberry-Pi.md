@@ -1,5 +1,3 @@
-
-
 ### Getting started  
 This guide assumes you are running [Raspbian](http://www.raspbian.org/) (Debian 7 – Wheezy) which can be downloaded from http://www.raspberrypi.org/downloads/
 
@@ -19,8 +17,15 @@ You should see
 ### Check your node version.  
 `$ node --version` // v0.12.0 seems to work
 
-### If node is not installed...  
-https://github.com/joyent/node/wiki/installing-node.js-via-package-manager
+### If node is not installed or an older version...  
+`wget http://node-arm.herokuapp.com/node_latest_armhf.deb` // Download latest  
+`sudo dpkg -i node_latest_armhf.deb` // Install  
+`node -v` // Check version again  
+source: http://weworkweplay.com/play/raspberry-pi-nodejs/
 
-### If you have an older version of node...  
-  
+### Install thingpipe  
+`npm install -g thingpipe` // You may get a bunch of "npm WARN unmet dependency" messages  
+`pipe --version` // Check that pipe is working
+
+### How to use the pipe command  
+https://github.com/open-eio/Open-Pipe-Kit/issues/3#issue-53931785
