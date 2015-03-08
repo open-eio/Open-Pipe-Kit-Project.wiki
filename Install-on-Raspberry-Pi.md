@@ -18,13 +18,20 @@ You should see
 `$ node --version` // v0.10.x is recommended if you will be interacting with USB devices 
 
 ### If node is not installed or an older version...  
+```
 wget http://node-arm.herokuapp.com/node_0.10.36_armhf.deb
 sudo dpkg -i node_0.10.36_armhf.deb
-`node -v` // Check version again  
+# Check version again  
+node -v
+```
 
-### Install thingpipe  
-`npm install -g opk-pipe-cli` // You may get a bunch of "npm WARN unmet dependency" messages but you can most likely ignore them  
-`pipe --version` // Check that pipe is working
+### Install opk-pipe-cli  
+```
+# You may get a bunch of "npm WARN unmet dependency" messages but you can most likely ignore them  
+npm install -g opk-pipe-cli 
+# Check that pipe is working
+pipe --version 
+```
 
 ### How to use the pipe command  
 https://github.com/open-eio/Open-Pipe-Kit/issues/3#issue-53931785
