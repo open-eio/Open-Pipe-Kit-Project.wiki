@@ -28,7 +28,7 @@ node -v
 ### Install opk-pipe-cli  
 ```
 # You may get a bunch of "npm WARN unmet dependency" messages but you can most likely ignore them  
-npm install -g opk-pipe-cli 
+sudo npm install -g opk-pipe-cli 
 # Check that pipe is working
 pipe --version 
 ```
