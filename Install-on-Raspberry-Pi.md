@@ -1,4 +1,5 @@
-### Getting started  
+### Getting started
+1. If you don't have a Raspberry Pi yet grab out from http://www.adafruit.com/products/2358
 This guide assumes you are running [Raspbian](http://www.raspbian.org/) (Debian 7 – Wheezy) which can be downloaded from http://www.raspberrypi.org/downloads/
 
 Before we do anything else  
@@ -36,4 +37,6 @@ pipe --version
 ### How to use the pipe command  
 https://github.com/open-eio/Open-Pipe-Kit/issues/3#issue-53931785
 
-TIP: Use screen to keep pipe watch running without having to keep the terminal open http://aperiodic.net/screen/quick_reference 
+TIP: 
+* Use screen to keep pipe watch running without having to keep the terminal open http://aperiodic.net/screen/quick_reference 
+* If you are deploying several pis you might be able to use the cheaper and lower power consumption Raspberry Pi Model A+ https://www.adafruit.com/products/2266
