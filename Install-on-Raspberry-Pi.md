@@ -1,5 +1,5 @@
 ### Getting started
-1. If you don't have a Raspberry Pi yet grab out from http://www.adafruit.com/products/2358
+1. If you don't have a Raspberry Pi yet grab one from http://www.adafruit.com/products/2358
 2. This guide assumes you are running [Raspbian](http://www.raspbian.org/) (Debian 7 – Wheezy) which can be downloaded from http://www.raspberrypi.org/downloads/
 
 Before we do anything else  
