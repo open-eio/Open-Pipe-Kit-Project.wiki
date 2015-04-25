@@ -1,11 +1,22 @@
-### Getting started
-1. If you don't have a Raspberry Pi yet grab one from http://www.adafruit.com/products/2358
-2. This guide assumes you are running [Raspbian](http://www.raspbian.org/) (Debian 7 – Wheezy) which can be downloaded from http://www.raspberrypi.org/downloads/
+## Before you get started
+1. [Raspberry Pi](https://www.raspberrypi.org/) – Grab one from http://www.adafruit.com/products/2358 if you don't have one already
+2. 8GB SD Card – You can get one [here](http://www.adafruit.com/products/1583) with the "NOOBS" installer on it.
+3. [Raspbian](http://www.raspbian.org/) – These [instructions to setup NOOBS](https://www.raspberrypi.org/help/noobs-setup/) are the easiest way to install if you did not get a card with Raspian pre installed.
+4. You also need a [power supply]() and either...
+ * A [keyboard, mouse, hdmi cable](http://www.adafruit.com/products/2129), and monitor
+ * A [console cable](http://www.adafruit.com/products/954)
+ * An [ethernet cable](http://www.adafruit.com/products/730)
 
-Before we do anything else  
+### Getting into the pi
+
+The first thing you need to do is to access the command line on the Pi
+
+### OS/software check
+
+#### Before we do anything else  
 `sudo apt-get update` // This makes sure your pack list is up to date.
 
-### To check what OS is on your Pi use lsb-release  
+#### To check what OS is on your Pi use lsb-release  
 `sudo apt-get install lsb-release` // Install  
 `lsb_release -a` // Run
 
@@ -15,10 +26,10 @@ You should see
 > Release:	7.0  
 > Codename:	wheezy  
 
-### Check your node version.  
+#### Check your node version.  
 `$ node --version` // v0.10.x is recommended if you will be interacting with USB devices 
 
-### If node is not installed or an older version...  
+#### If node is not installed or an older version...  
 ```
 wget http://node-arm.herokuapp.com/node_0.10.36_armhf.deb
 sudo dpkg -i node_0.10.36_armhf.deb
