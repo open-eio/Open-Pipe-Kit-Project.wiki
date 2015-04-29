@@ -2,14 +2,17 @@
 1. [Raspberry Pi](https://www.raspberrypi.org/) – Grab one from http://www.adafruit.com/products/2358 if you don't have one already
 2. 8GB SD Card – You can get one [here](http://www.adafruit.com/products/1583) with the "NOOBS" installer on it.
 3. [Raspbian](http://www.raspbian.org/) – These [instructions to setup NOOBS](https://www.raspberrypi.org/help/noobs-setup/) are the easiest way to install if you did not get a card with Raspian pre installed.
-4. You also need a [power supply]() and either...
- * A [keyboard, mouse, hdmi cable](http://www.adafruit.com/products/2129), and monitor
+4. You also need a  and either...
+ * A [keyboard, mouse, hdmi cable](http://www.adafruit.com/products/2129), [power supply](https://www.adafruit.com/products/501), and monitor
  * A [console cable](http://www.adafruit.com/products/954)
- * An [ethernet cable](http://www.adafruit.com/products/730)
+ * An [ethernet cable](http://www.adafruit.com/products/730) and [power supply](https://www.adafruit.com/products/501)
 
 ### Getting into the pi
 
-The first thing you need to do is to access the command line on the Pi
+The first thing you need to do is to access the command line on the Pi. Here are links to instructions for your 3 different options:
+* [Console cable](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-5-using-a-console-cable/overview)
+* [Ethernet]()
+* [Keyboard/mouse/monitor]()
 
 ### OS/software check
 
