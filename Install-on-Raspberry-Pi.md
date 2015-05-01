@@ -47,16 +47,22 @@ sudo dpkg -i node_0.10.36_armhf.deb
 node -v
 ```
 
-## Install opk-pipe-cli  
+## OPK setup
 ```
-# You may get a bunch of "npm WARN unmet dependency" messages but you can most likely ignore them  
-sudo npm install -g opk-pipe-cli 
-# Check that pipe is working
-pipe --version 
+mkdir drivers
+ 
+git clone https://github.com/openpipekit/opk-temper1-cli.git
+git clone https://github.com/openpipekit/opk-phant-cli.git
+ 
+./drivers/opk-temper1-cli/install
+sudo ./drivers/opk-temper1-cli/detect
+ 
+sudo ./drivers/opk-temper1-cli/pull --path 0001:0005:01 --scale farenheit
+ 
+sudo ./drivers/opk-temper1-cli/pull --path 0001:0005:01 --scale farenheit | ./drivers/opk-phant-cli/push --url data.sparkfun.com --public_key NJymJmGb9otlJgXpJRVz --private_key 5dyndn9mb1tE26ev2WAn --field_name temp
+ 
+watch -n60 "sudo ./drivers/opk-temper1-cli/pull --path 0001:0005:01 --scale farenheit | ./drivers/opk-phant-cli/push --url data.sparkfun.com --public_key NJymJmGb9otlJgXpJRVz --private_key 5dyndn9mb1tE26ev2WAn --field_name temp"
 ```
-
-## How to use the pipe command  
-https://github.com/open-eio/Open-Pipe-Kit/issues/3#issue-53931785
 
 TIP: 
 * Use screen to keep pipe watch running without having to keep the terminal open http://aperiodic.net/screen/quick_reference 
