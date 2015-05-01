@@ -12,7 +12,7 @@
 
 ### Console Cable
 1. Hardware: [console cable](http://www.adafruit.com/products/954) + [ethernet cable](http://www.adafruit.com/products/730)
-2. Install OS: [Download](https://www.raspberrypi.org/downloads/) + [install](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md) [Raspian](http://www.raspbian.org/)
+2. Install OS: [Download](https://www.raspberrypi.org/downloads/) + [install](https://www.raspberrypi.org/documentation/installation/installing-images/) [Raspian](http://www.raspbian.org/)
 3. Connect: [using a console cable](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-5-using-a-console-cable/overview)
  * I ended up using the [second link](http://changux.co/osx-installer-to-pl2303-serial-usb-on-osx-lio) to [install the driver](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-5-using-a-console-cable/software-installation-mac) but it did not work. To fix this I found http://zittlau.ca/fix-usb-serial-console-on-raspberry-pi-for-yosemite/ You could avoid this issue by using the first link, though I think the link I found has a newer version.
 
