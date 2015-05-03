@@ -28,7 +28,7 @@
 
 ### To check what OS is on your Pi use lsb-release  
 `sudo apt-get install lsb-release` // Install  
-` ` // Run
+`lsb_release -a` // Run
 
 You should see  
 > Distributor ID:	Debian  
@@ -50,18 +50,18 @@ node -v
 ## OPK setup
 ```
 mkdir drivers
- 
+cd drivers
 git clone https://github.com/openpipekit/opk-temper1-cli.git
 git clone https://github.com/openpipekit/opk-phant-cli.git
  
-./drivers/opk-temper1-cli/install
-sudo ./drivers/opk-temper1-cli/detect
+./opk-temper1-cli/install
+sudo ./opk-temper1-cli/detect
  
-sudo ./drivers/opk-temper1-cli/pull --path 0001:0005:01 --scale farenheit
+sudo ./opk-temper1-cli/pull --path 0001:0005:01 --scale farenheit
  
-sudo ./drivers/opk-temper1-cli/pull --path 0001:0005:01 --scale farenheit | ./drivers/opk-phant-cli/push --url data.sparkfun.com --public_key NJymJmGb9otlJgXpJRVz --private_key 5dyndn9mb1tE26ev2WAn --field_name temp
+sudo ./opk-temper1-cli/pull --path 0001:0005:01 --scale farenheit | ./opk-phant-cli/push --url data.sparkfun.com --public_key NJymJmGb9otlJgXpJRVz --private_key 5dyndn9mb1tE26ev2WAn --field_name temp
  
-watch -n60 "sudo ./drivers/opk-temper1-cli/pull --path 0001:0005:01 --scale farenheit | ./drivers/opk-phant-cli/push --url data.sparkfun.com --public_key NJymJmGb9otlJgXpJRVz --private_key 5dyndn9mb1tE26ev2WAn --field_name temp"
+watch -n60 "sudo ./opk-temper1-cli/pull --path 0001:0005:01 --scale farenheit | ./opk-phant-cli/push --url data.sparkfun.com --public_key NJymJmGb9otlJgXpJRVz --private_key 5dyndn9mb1tE26ev2WAn --field_name temp"
 ```
 
 # TIPS: 
