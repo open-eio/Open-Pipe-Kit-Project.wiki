@@ -12,7 +12,7 @@
 
 ### Console Cable
 1. Hardware: [console cable](http://www.adafruit.com/products/954) + [ethernet cable](http://www.adafruit.com/products/730)
-2. Install OS: [Download](https://www.raspberrypi.org/downloads/) + [install](https://www.raspberrypi.org/documentation/installation/installing-images/) [Raspian](http://www.raspbian.org/)
+2. Install OS: [Download](https://www.raspberrypi.org/downloads/) + [install](https://www.raspberrypi.org/documentation/installation/installing-images/) ([Raspian](http://www.raspbian.org/))
 3. Connect: [using a console cable](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-5-using-a-console-cable/overview)
  * I ended up using the [second link](http://changux.co/osx-installer-to-pl2303-serial-usb-on-osx-lio) to [install the driver](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-5-using-a-console-cable/software-installation-mac) but it did not work. To fix this I found http://zittlau.ca/fix-usb-serial-console-on-raspberry-pi-for-yosemite/ You could avoid this issue by using the first link, though I think the link I found has a newer version.
 
@@ -64,6 +64,15 @@ sudo ./drivers/opk-temper1-cli/pull --path 0001:0005:01 --scale farenheit | ./dr
 watch -n60 "sudo ./drivers/opk-temper1-cli/pull --path 0001:0005:01 --scale farenheit | ./drivers/opk-phant-cli/push --url data.sparkfun.com --public_key NJymJmGb9otlJgXpJRVz --private_key 5dyndn9mb1tE26ev2WAn --field_name temp"
 ```
 
-TIP: 
+# TIPS: 
 * Use screen to keep pipe watch running without having to keep the terminal open http://aperiodic.net/screen/quick_reference 
 * If you are deploying several pis you might be able to use the cheaper and lower power consumption Raspberry Pi Model A+ https://www.adafruit.com/products/2266
+
+![](https://learn.adafruit.com/system/assets/assets/000/003/130/medium800/learn_raspberry_pi_gpio_closeup.jpg?1396791839)
+
+## Screen
+* `screen /dev/cu.usbserial 115200`
+* `detach	C-a d`
+* `screen -x`
+
+http://aperiodic.net/screen/quick_reference
