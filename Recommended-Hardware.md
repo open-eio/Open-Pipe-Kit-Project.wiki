@@ -1,6 +1,6 @@
 To run OPK, you'll need a hardware device that can run Linux and which can connect to the internet (typically via wifi).  Below are some recommended hardware options. 
 
-## Embedded Linux
+## Base computer (embedded linux - capable)
 
 ### Raspberry Pi
 
