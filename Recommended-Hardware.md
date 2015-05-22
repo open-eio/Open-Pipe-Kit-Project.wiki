@@ -13,6 +13,7 @@ To run OPK, you'll need a hardware device that can run Linux and which can conne
 - Versions
 
 ## SD Cards
+* http://www.newegg.com/Product/Product.aspx?Item=9SIA7252TH7185
 * http://reprage.com/post/what-are-the-best-sd-cards-to-use-in-a-raspberry-pi/
 
 ## Wifi dongles
