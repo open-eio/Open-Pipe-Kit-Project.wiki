@@ -17,7 +17,7 @@ To run OPK, you'll need a hardware device that can run Linux and which can conne
 
 ## Wifi dongles
 * http://www.amazon.com/gp/product/B002SZEOLG/ref=od_aui_detailpages00?ie=UTF8&psc=1
-* http://www.amazon.com/gp/product/B00DW0MAIA/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1
+* http://www.newegg.com/Product/Product.aspx?Item=9SIA7N72NY8259
 
 ## Power supply
 * http://www.adafruit.com/products/501
